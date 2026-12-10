@@ -1,0 +1,115 @@
+🎵 Git e GitHub — Minha História em Versões
+Estilo sugerido: rap educativo, com refrão animado e fácil de memorizar.
+
+[Intro]
+
+Abre o terminal, começa a missão,
+Hoje é dia de aprender controle de versão.
+Se o código mudou, não precisa se assustar,
+Com Git e GitHub, vamos versionar!
+
+[Verso 1 — Primeiros comandos]
+
+git init, começa o projeto,
+Cria o repositório, deixa tudo certo.
+git status, pra verificar,
+Quais são os arquivos que acabei de alterar.
+
+git add, prepara a alteração,
+git commit, registra uma versão.
+Com uma mensagem pra documentar,
+O que eu fiz e o que acabei de mudar.
+
+[Refrão]
+
+Git é controle, GitHub é conexão,
+Meu código tem história, tem colaboração.
+Add, commit, push, pull,
+Versionando o código, dominando a tool!
+
+Cria uma branch, pode experimentar,
+Se alguma coisa der errado, podemos corrigir.
+Merge nas mudanças, vamos integrar,
+Com Git e GitHub, nosso código vai evoluir!
+
+[Verso 2 — Git e GitHub]
+
+Git é a ferramenta de versionamento,
+GitHub hospeda e facilita o compartilhamento.
+Um trabalha local, o outro na internet,
+Juntos deixam o desenvolvimento completo.
+
+git clone, copia o repositório,
+Com seus arquivos e também seu histórico.
+git push, envia, git pull, atualiza,
+Trabalhar em equipe, o Git facilita!
+
+[Verso 3 — Branches e Git Flow]
+
+A main guarda a versão de produção,
+A develop recebe a próxima evolução.
+A feature cria nova funcionalidade,
+Sem comprometer a estabilidade.
+
+A release prepara a publicação,
+Testando e corrigindo antes da produção.
+A hotfix resolve um problema urgente,
+Pra corrigir a produção rapidamente.
+
+[Refrão]
+
+Git é controle, GitHub é conexão,
+Meu código tem história, tem colaboração.
+Add, commit, push, pull,
+Versionando o código, dominando a tool!
+
+Cria uma branch, pode experimentar,
+Se alguma coisa der errado, podemos corrigir.
+Merge nas mudanças, vamos integrar,
+Com Git e GitHub, nosso código vai evoluir!
+
+[Verso 4 — Branch e Merge]
+
+git branch, uma nova realidade,
+Um universo paralelo de criatividade.
+git switch, pra outra branch viajar,
+git switch -c, pra criar e já entrar.
+
+git merge, as histórias vão se unir,
+Mas um conflito também pode surgir.
+Analisa as mudanças com muita atenção,
+Resolve os conflitos e conclui a integração.
+
+[Verso 5 — Colaboração]
+
+Pull Request, solicito integração,
+Code Review, revisamos a implementação.
+Issue registra tarefa ou correção,
+README explica toda a aplicação.
+
+git log, nossa história registrada,
+Cada commit, uma etapa conquistada.
+Não importa se você está começando,
+A cada nova versão, você vai melhorando!
+
+[Refrão final]
+
+Git é controle, GitHub é conexão,
+Organização, segurança e colaboração.
+Add, commit, push, pull,
+Todo desenvolvedor precisa dessa tool!
+
+Main, develop, feature e release,
+Hotfix na emergência, corrigindo a crise.
+Cada commit é um passo na evolução,
+Git e GitHub, controle de versão!
+
+[Final]
+
+Codificou? git add!
+Registrou? git commit!
+Vai enviar? git push!
+Atualizar? git pull!
+
+Do primeiro comando até a produção,
+Programando juntos, construindo inovação! 🎶
